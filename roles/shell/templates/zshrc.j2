@@ -90,6 +90,7 @@ then
   {{ (shell_omz_colorize_style != "") | ternary('', '# ') }}ZSH_COLORIZE_STYLE="{{ shell_omz_colorize_style }}"
   {{ (shell_omz_colorize_tool != "") | ternary('', '# ') }}ZSH_COLORIZE_TOOL="{{ shell_omz_colorize_tool }}"
 
+  ZSH_DISABLE_COMPFIX="true"
   ZSH_COMPDUMP="{{ shell_zsh_compdump }}-${SHORT_HOST:-$(hostname -s)}-${ZSH_VERSION}"
 
   autoload -Uz compinit
@@ -98,8 +99,6 @@ then
   else
     compinit -d "$ZSH_COMPDUMP"
   fi
-
-  ZSH_DISABLE_COMPFIX="true"
 
   # Load oh-my-zsh
   source "{{ shell_omz_script }}"
