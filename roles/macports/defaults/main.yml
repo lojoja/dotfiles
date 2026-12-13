@@ -89,6 +89,12 @@ macports_ports_default:
   - port: py314-ansible
   - port: py314-pexpect
   - port: py314-pygments
+  - port: python315
+  - port: py315-build
+  - port: py315-curl-cffi
+  - port: py315-installer
+  - port: py315-pip
+  - port: py315-wheel
   - port: nodejs24
   - port: npm11
   - port: openjdk21-temurin
