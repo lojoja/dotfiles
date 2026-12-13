@@ -75,12 +75,11 @@ shell_omz_plugins:
   - jsontools
   - kitty
   - macos
-  - pip
-  - poetry
   - python
   - sublime
   - sublime-merge
   - thefuck
+  - uv
   - zsh-interactive-cd
 shell_omz_colorize_style: github-dark
 shell_omz_colorize_tool: pygmentize
