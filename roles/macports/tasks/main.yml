@@ -27,7 +27,7 @@
     - name: Install ports
       community.general.macports:
         name: "{{ item.port }}"
-        variant: "{{ item.variant | default(None) }}"
+        variant: "{{ item.variant | default(omit) }}"
         state: present
       loop: "{{ macports_ports }}"
       loop_control:
